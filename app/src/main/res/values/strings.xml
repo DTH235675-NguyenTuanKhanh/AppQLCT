@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">Quản Lý Chi Tiêu</string>
+
+    <string name="login_title">QUẢN LÝ CHI TIÊU</string>
+    <string name="hint_username">Tên đăng nhập</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="txt_register">Chưa có tài khoản? Đăng ký ngay</string>
+
+    <string name="add_transaction_title">THÊM CHI TIÊU MỚI</string>
+    <string name="hint_amount">Nhập số tiền (VNĐ)</string>
+    <string name="hint_note">Ghi chú (ví dụ: Ăn sáng)</string>
+    <string name="category_label">Chọn danh mục:</string>
+    <string name="source_label">Chọn nguồn tiền:</string>
+    <string name="btn_save">Lưu Giao Dịch</string>
+
+
+    <string-array name="categories_array">
+        <item>🍔 Ăn uống</item>
+        <item>🚗 Di chuyển</item>
+        <item>🏠 Nhà cửa và Tiền ích</item>
+        <item>🛍️ Mua sắm</item>
+        <item>🎬 Giải trí</item>
+        <item>🏥 Sức khỏe</item>
+        <item>🎓 Giáo dục</item>
+        <item>🎁 Quà tặng</item>
+        <item>🛠️ Phát sinh khác</item>
+    </string-array>
+    <string-array name="income_categories_array">
+        <item>💰 Lương</item>
+        <item>🧧 Thưởng</item>
+        <item>📈 Đầu tư</item>
+        <item>🎁 Được tặng</item>
+        <item>💵 Thu nhập khác</item>
+        <item>🏦 Lãi tiết kiệm</item>
+        <item>🚲 Bán đồ cũ</item>
+    </string-array>
+    <string name="ql_brand_title">Quản lý\nchi tiêu</string>
+    <string name="ql_login_intro">Xem số dư và giao dịch của bạn.</string>
+    <string name="ql_register_link">Chưa có tài khoản? Đăng ký</string>
+    <string name="ql_login_link">Đã có tài khoản? Đăng nhập</string>
+    <string name="ql_register_title">Tạo tài khoản</string>
+    <string name="ql_register_action">Đăng ký</string>
+    <string name="ql_full_name">Họ và tên</string>
+    <string name="ql_confirm_password">Xác nhận mật khẩu</string>
+    <string name="ql_password_length">Tối thiểu 6 ký tự</string>
+    <string name="ql_nav_home">Trang chủ</string>
+    <string name="ql_overview">Tổng quan</string>
+    <string name="ql_balance">Số dư chung</string>
+    <string name="ql_income">Thu nhập</string>
+    <string name="ql_expense">Chi tiêu</string>
+    <string name="ql_breakdown">Phân bổ theo danh mục</string>
+    <string name="ql_chart_empty_income">Chưa có khoản thu trong tháng này</string>
+    <string name="ql_chart_empty_expense">Chưa có khoản chi trong tháng này</string>
+    <string name="ql_chart_value">%1$s · %2$s</string>
+    <string name="ql_signed_income">+%1$s</string>
+    <string name="ql_signed_expense">−%1$s</string>
+    <string name="ql_add_transaction">Thêm giao dịch</string>
+    <string name="ql_edit_transaction">Sửa giao dịch</string>
+    <string name="ql_delete_transaction">Xóa giao dịch</string>
+    <string name="ql_delete_confirmation">Bạn có chắc chắn muốn xóa giao dịch này?</string>
+    <string name="ql_delete_success">Đã xóa giao dịch.</string>
+    <string name="ql_delete_failed">Không tìm thấy giao dịch.</string>
+    <string name="ql_transaction_actions">Thao tác giao dịch</string>
+    <string name="ql_transaction_type">Loại giao dịch</string>
+    <string name="ql_amount">Số tiền</string>
+    <string name="ql_note">Ghi chú (không bắt buộc)</string>
+    <string name="ql_category">Danh mục</string>
+    <string name="ql_wallet">Ví</string>
+    <string name="ql_save_transaction">Lưu giao dịch</string>
+    <string name="ql_update_transaction">Cập nhật giao dịch</string>
+    <string name="ql_back">Quay lại</string>
+    <string name="ql_cancel">Hủy</string>
+    <string name="ql_save">Lưu</string>
+    <string name="ql_delete">Xóa</string>
+    <string name="ql_history">Lịch sử</string>
+    <string name="ql_all">Tất cả</string>
+    <string name="ql_income_short">Khoản thu</string>
+    <string name="ql_expense_short">Khoản chi</string>
+    <string name="ql_category_unknown">Chưa phân loại</string>
+    <string name="ql_wallet_unknown">Chưa chọn ví</string>
+    <string name="ql_transaction_details">%1$s · %2$s</string>
+    <string name="ql_history_empty">Chưa có giao dịch</string>
+    <string name="ql_history_empty_income">Chưa có khoản thu</string>
+    <string name="ql_history_empty_expense">Chưa có khoản chi</string>
+    <string name="ql_account">Tài khoản</string>
+    <string name="ql_profile_default">Người dùng</string>
+    <string name="ql_edit_name">Chỉnh sửa họ tên</string>
+    <string name="ql_logout">Đăng xuất</string>
+    <string name="ql_update_name_failed">Chưa thể cập nhật họ tên.</string>
+    <string name="ql_required">Vui lòng nhập thông tin này.</string>
+    <string name="ql_login_invalid">Tên đăng nhập hoặc mật khẩu chưa đúng.</string>
+    <string name="ql_user_exists">Tên đăng nhập đã được sử dụng.</string>
+    <string name="ql_password_mismatch">Mật khẩu xác nhận chưa khớp.</string>
+    <string name="ql_invalid_amount">Nhập số tiền hợp lệ lớn hơn 0.</string>
+    <string name="ql_please_select">Vui lòng chọn danh mục và ví.</string>
+    <string name="ql_registration_success">Đăng ký thành công.</string>
+    <string name="ql_registration_error">Chưa thể tạo tài khoản. Vui lòng thử lại.</string>
+    <string name="ql_save_transaction_failed">Chưa thể lưu giao dịch.</string>
+    <string name="ql_transaction_date">Ngày giao dịch</string>
+    <string name="ql_choose_date">Chọn ngày</string>
+    <string name="ql_choose_transaction_date">Chọn ngày giao dịch</string>
+    <string name="ql_confirm_date">Áp dụng</string>
+    <string name="ql_undated_transaction">Chưa có ngày</string>
+    <string name="ql_monthly_report">Báo cáo theo tháng</string>
+    <string name="ql_month_label">Tháng %1$s/%2$s</string>
+    <string name="ql_previous_month">Tháng trước</string>
+    <string name="ql_next_month">Tháng sau</string>
+    <string name="ql_monthly_net">Chênh lệch thu chi</string>
+    <string name="ql_report_undated_notice">Giao dịch chưa có ngày được giữ trong Lịch sử và chưa tính vào báo cáo tháng.</string>
+    <string name="ql_operation_failed">Không thể hoàn tất. Vui lòng thử lại.</string>
+    <string name="ql_finance_tools">Quản lý tài chính</string>
+    <string name="ql_change_password">Đổi mật khẩu</string>
+    <string name="ql_login_working">Đang đăng nhập…</string>
+    <string name="ql_register_working">Đang tạo tài khoản…</string>
+    <string name="ql_monthly_comparison">Tháng trước · Thu %1$s · Chi %2$s</string>
+    <plurals name="ql_budget_alert">
+        <item quantity="other">%d ngân sách gần hoặc đã chạm giới hạn</item>
+    </plurals>
+    <string name="ql_history_filters">Tìm kiếm và bộ lọc</string>
+    <string name="ql_history_filtered">Đang lọc · Chỉnh bộ lọc</string>
+    <string name="ql_find_note">Tìm theo ghi chú</string>
+    <string name="ql_all_wallets">Tất cả ví</string>
+    <string name="ql_all_categories">Tất cả danh mục</string>
+    <string name="ql_clear_filters">Bỏ lọc</string>
+    <string name="ql_no_matching_transactions">Không tìm thấy giao dịch phù hợp</string>
+    <string name="ql_transfer">Chuyển ví</string>
+    <string name="ql_transfer_wallets">%1$s → %2$s</string>
+    <string name="ql_daily_limit">Hạn mức chi mỗi ngày</string>
+    <string name="ql_set_daily_limit">Đặt hạn mức chi mỗi ngày</string>
+    <string name="ql_edit_daily_limit">Đổi hạn mức ngày</string>
+    <string name="ql_disable_daily_limit">Tắt hạn mức ngày</string>
+    <string name="ql_disable_daily_confirm">Bạn sẽ có thể lưu khoản chi mà không bị giới hạn theo ngày.</string>
+    <string name="ql_daily_limit_instructions">Đặt mức tối đa bạn muốn chi mỗi ngày, tính chung cho tất cả ví.</string>
+    <string name="ql_daily_amount">Số tiền tối đa mỗi ngày</string>
+    <string name="ql_daily_spending_status">Hôm nay đã chi %1$s / %2$s\nCòn lại %3$s</string>
+    <string name="ql_daily_home">Hạn mức hôm nay · %1$s / %2$s\nCòn lại %3$s</string>
+    <string name="ql_daily_limit_reached">Đã chạm hạn mức ngày.</string>
+    <string name="ql_daily_limit_over">Đã vượt hạn mức ngày.</string>
+    <string name="ql_daily_amount_blocked">Vượt hạn mức ngày %1$s. Có thể lưu tối đa %2$s cho khoản này.</string>
+    <string name="ql_daily_date_required">Chọn ngày để kiểm tra hạn mức trước khi tăng khoản chi.</string>
+    <string name="ql_daily_rule_blocked">Kỳ %1$s đang chờ vì vượt hạn mức ngày.</string>
+    <string name="ql_monthly_budgets">Ngân sách theo tháng</string>
+</resources>

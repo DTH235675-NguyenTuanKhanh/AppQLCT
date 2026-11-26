@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ql_canvas">#101824</color>
+    <color name="ql_surface">#182435</color>
+    <color name="ql_surface_alt">#202E41</color>
+    <color name="ql_text">#F1F6FA</color>
+    <color name="ql_muted">#AABACB</color>
+    <color name="ql_border">#344458</color>
+    <color name="ql_outline">#8698AB</color>
+    <color name="ql_primary">#8BEDC6</color>
+    <color name="ql_on_primary">#04392D</color>
+    <color name="ql_accent_surface">#19483D</color>
+    <color name="ql_on_accent">#B8F6DE</color>
+    <color name="ql_income">#91E9C1</color>
+    <color name="ql_income_bg">#183C35</color>
+    <color name="ql_expense">#FFB3A3</color>
+    <color name="ql_expense_bg">#472F34</color>
+    <color name="ql_error">#FFB4B9</color>
+    <color name="ql_on_error">#650D1F</color>
+    <bool name="ql_light_system_bars">false</bool>
+</resources>

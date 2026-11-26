@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ql_canvas">#F2F5F7</color>
+    <color name="ql_surface">#FFFFFF</color>
+    <color name="ql_surface_alt">#E7EDF1</color>
+    <color name="ql_text">#162238</color>
+    <color name="ql_muted">#526275</color>
+    <color name="ql_border">#D7E0E7</color>
+    <color name="ql_outline">#738297</color>
+    <color name="ql_primary">#006B56</color>
+    <color name="ql_on_primary">#FFFFFF</color>
+    <color name="ql_accent_surface">#D8F2E8</color>
+    <color name="ql_on_accent">#075044</color>
+    <color name="ql_income">#006B54</color>
+    <color name="ql_income_bg">#E1F5EC</color>
+    <color name="ql_expense">#983F31</color>
+    <color name="ql_expense_bg">#FCEDE7</color>
+    <color name="ql_error">#A32C37</color>
+    <color name="ql_on_error">#FFFFFF</color>
+    <color name="ql_hero_start">#101C36</color>
+    <color name="ql_hero_end">#194450</color>
+    <color name="ql_hero_text">#F4FCFE</color>
+    <color name="ql_hero_muted">#C2D9E4</color>
+    <color name="ql_hero_accent">#A9FFD5</color>
+    <color name="ql_hero_negative">#FFBEAD</color>
+    <color name="ql_chart_teal">#06836E</color>
+    <color name="ql_chart_blue">#4279C6</color>
+    <color name="ql_chart_gold">#B77529</color>
+    <color name="ql_chart_violet">#8365C0</color>
+    <color name="ql_chart_rose">#BA587B</color>
+    <color name="ql_chart_slate">#518498</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <bool name="ql_light_system_bars">true</bool>
+</resources>
